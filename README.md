@@ -103,3 +103,24 @@ node bin/cutline.mjs verify "https://www.youtube.com/shorts/aqz-KE-bpKQ" --cpm 3
 - [Best Clipping Sites Like Whop Content Rewards (2026)](https://cutlinedrops.com/alternatives/whop-content-rewards)
 - [Best AI Clipping & View Verification Tools (2026)](https://cutlinedrops.com/guides/best-clipping-tools)
 - [Installable Agent Skill on skills.sh](https://www.skills.sh/robocular/cutline-mcp/cutline-drops)
+
+## Dual-Rail Machine Payments (Tempo MPP + x402 v2, Base Mainnet USDC)
+
+Three live pay-per-call verification endpoints serve both **Tempo MPP** (`WWW-Authenticate: Payment`, `Authorization: Payment`, `Payment-Receipt`) and **x402 v2** (`PAYMENT-REQUIRED`, `PAYMENT-SIGNATURE`, `PAYMENT-RESPONSE`) in Base Mainnet USDC (`chainId: 8453`, zero signup, zero API keys):
+
+| Endpoint | Price (Base USDC) | Output |
+| --- | --- | --- |
+| `POST https://cutlinedrops.com/api/x402/verify-post` | `$0.01` | Live views, likes, uploader handle check, engagement anomaly score for 1 TikTok, Reels, or Shorts URL |
+| `POST https://cutlinedrops.com/api/x402/audit-creator` | `$0.02` | Creator authenticity score (0-100), fake-view flags, and recommended CPM across up to 15 URLs |
+| `POST https://cutlinedrops.com/api/x402/verify-batch` | `$0.05` | Parallel live view verification + payout math + CSV across up to 250 URLs |
+
+- **OpenAPI 3.1**: `https://cutlinedrops.com/openapi.json`
+- **A2A Agent Card**: `https://cutlinedrops.com/.well-known/agent-card.json`
+- **x402 Discovery**: `https://cutlinedrops.com/.well-known/x402`
+- **llms.txt**: `https://cutlinedrops.com/llms.txt`
+
+## 1-Click Browser 1080p Viral Clip Studio (Zero Watermark)
+
+- **Viral Clip Maker**: `https://cutlinedrops.com/viral-clip-maker` (Pinned Viral Top Hook Banner, Broadcast Studio Voice DSP, copyright-free split-screen retention visuals, active-speaker Smart Face Auto-Reframe, 0-99 viral moment finder, direct YouTube/Kick tab capture)
+- **8-Language Browser Whisper Auto-Captions**: `https://cutlinedrops.com/auto-captions` (EN, FR, ES, DE, PT, NL, IT, Auto + 1-click `.SRT` export)
+- **Whop Clipping Agency Embed**: `https://cutlinedrops.com/whop-clipping-studio` (branded iframe studio + campaign MP4/hook/split-screen URL presets)
