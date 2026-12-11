@@ -1,5 +1,7 @@
 # Cutline MCP Server & x402 Social View Verifier
 
+[![Cutline MCP connector](https://glama.ai/mcp/connectors/app.vercel.cutline-drops/cutline/badges/score.svg)](https://glama.ai/mcp/connectors/app.vercel.cutline-drops/cutline)
+
 Live remote Model Context Protocol (MCP) server and Base Mainnet x402 API for [Cutline](https://cutlinedrops.com).
 
 No local installation or API key is required for the hosted Streamable HTTP MCP endpoint.
