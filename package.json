@@ -1,6 +1,6 @@
 {
   "name": "cutline-mcp",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Zero-dependency CLI, Agent Skill, and remote MCP connector for Cutline Drops: live TikTok/Reels/Shorts view verification, 0% creator-fee clipping drops, and Base x402 social audits.",
   "type": "module",
   "bin": {
