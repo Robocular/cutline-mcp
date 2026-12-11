@@ -32,7 +32,7 @@ Connect directly to `https://cutlinedrops.com/api/mcp` (`com.cutlinedrops/cutlin
 1. `list_open_drops`: Active clipping drops with CPM, remaining budget pool, min views, and claim URLs.
 2. `get_clipper_leaderboard`: Aggregated verified views and earnings (zero PII).
 3. `verify_clip_post`: Live view, like, and handle verification for a public TikTok, Reels, or Shorts URL.
-4. `verify_clip_batch`: Parallel view verification across multiple public clip URLs.
+4. `audit_clip_batch`: Parallel view verification across multiple public clip URLs.
 5. `calculate_clipping_roi`: Creator and brand CPM fee comparison vs Whop, Vyro, and OpusClip.
 
 ## Autonomous x402 Endpoints (Base Mainnet USDC, `eip155:8453`)
