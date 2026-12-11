@@ -82,3 +82,22 @@ node bin/cutline.mjs roi 10000 3.5
 ## License
 
 MIT
+
+## Agency Batch CSV Audit CLI (v1.4.0)
+
+Audit up to 25 public TikTok, Instagram Reels, or YouTube Shorts URLs free from the terminal (or up to 250 URLs per batch with `CUTLINE_PRO_KEY` from [Agency Pro](https://cutlinedrops.com/pricing)):
+
+```bash
+# Audit a newline-delimited list of clip links and export payout CSV
+node bin/cutline.mjs batch urls.txt --cpm 3.50 --csv payouts.csv
+
+# Audit a single clip live
+node bin/cutline.mjs verify "https://www.youtube.com/shorts/aqz-KE-bpKQ" --cpm 3.50
+```
+
+## Guides & Live Tools
+- [Free 1080p Browser 9:16 Clip Remixer (0 watermark)](https://cutlinedrops.com/remixer)
+- [Zero-Signup Live TikTok, Reels & Shorts View Verifier](https://cutlinedrops.com/verify)
+- [Best Clipping Sites Like Whop Content Rewards (2026)](https://cutlinedrops.com/alternatives/whop-content-rewards)
+- [Best AI Clipping & View Verification Tools (2026)](https://cutlinedrops.com/guides/best-clipping-tools)
+- [Installable Agent Skill on skills.sh](https://www.skills.sh/robocular/cutline-mcp/cutline-drops)
