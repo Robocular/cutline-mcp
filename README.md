@@ -42,7 +42,7 @@ curl -sS -X POST https://cutlinedrops.com/api/mcp \
 | `list_open_drops` | Browse live pay-per-view clipping drops with CPM, remaining pool, and zero-signup claim URLs |
 | `get_clipper_leaderboard` | Fetch aggregated verified views and earnings across ranked clippers (zero PII) |
 | `verify_clip_post` | Live-verify public TikTok, Instagram Reels, or YouTube Shorts views, likes, and handle ownership |
-| `verify_clip_batch` | Audit multiple public social clip URLs in parallel |
+| `audit_clip_batch` | Audit multiple public social clip URLs in parallel |
 | `calculate_clipping_roi` | Compare creator and brand economics across Cutline, Whop Content Rewards, Vyro, and OpusClip |
 
 ## Autonomous x402 Endpoints (Base Mainnet USDC)
