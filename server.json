@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cutlinedrops/cutline",
+  "title": "Cutline Global Clipping Drops MCP",
+  "description": "0% creator fee clipping drops (Card/USDC/XMR), Vyro/OpusClip ROI math & live clip audits.",
+  "version": "1.3.0",
+  "websiteUrl": "https://cutlinedrops.com",
+  "icons": [
+    {
+      "src": "https://cutlinedrops.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cutlinedrops.com/api/mcp"
+    }
+  ]
+}
