@@ -61,6 +61,24 @@ Discovery manifest: `https://cutlinedrops.com/.well-known/x402`
 - RSS Feed (supports `?ref=@partner` 5% referral tagging): `https://cutlinedrops.com/feed.xml`
 - Live SVG Pool Badge: `https://cutlinedrops.com/api/badge/board.svg`
 
+## Agent Skill & CLI
+
+Install the `cutline-drops` Agent Skill (`skills/cutline-drops/SKILL.md`) in Claude Code, Codex, Cursor, or Antigravity:
+
+```bash
+npx skills add Robocular/cutline-mcp
+```
+
+Or run the zero-dependency CLI directly with Node 18+:
+
+```bash
+node bin/cutline.mjs drops
+node bin/cutline.mjs verify "https://www.youtube.com/shorts/aqz-KE-bpKQ"
+node bin/cutline.mjs roi 10000 3.5
+```
+
+- **A2A Agent Card**: `https://cutlinedrops.com/.well-known/agent-card.json` (and `/.well-known/agent.json`)
+
 ## License
 
 MIT
