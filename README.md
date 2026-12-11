@@ -10,8 +10,10 @@ No local installation or API key is required for the hosted Streamable HTTP MCP 
 - **Official MCP Registry**: `com.cutlinedrops/cutline` (v1.3.0)
 - **Server Card**: `https://cutlinedrops.com/.well-known/mcp/server-card.json`
 - **OpenAPI 3.1 Spec**: `https://cutlinedrops.com/openapi.json`
-- **Free Browser 1080p 9:16 Clip Remixer**: `https://cutlinedrops.com/remixer` (runs 100% locally in your browser, zero watermark, zero upload)
-- **Live Bulk View Verifier**: `https://cutlinedrops.com/verify`
+- **1-Click 1080p Viral Clip Studio**: `https://cutlinedrops.com/viral-clip-maker` (Active-Speaker Smart Face Auto-Reframe, dead-air cuts, direct MP4/Dropbox URL import, zero watermark, runs 100% in your browser)
+- **Browser Whisper Auto-Captions**: `https://cutlinedrops.com/auto-captions` (word-synced karaoke captions, zero upload queue)
+- **Embeddable Whop Clipping Agency Studio**: `https://cutlinedrops.com/whop-clipping-studio` (custom agency branding + pre-loaded campaign MP4 embed URL for Whop Website Embed tabs)
+- **Live Bulk View Verifier (250 URLs CSV)**: `https://cutlinedrops.com/verify`
 
 ## Quick Connect (Streamable HTTP, Zero Auth)
 
