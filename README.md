@@ -1,0 +1,64 @@
+# Cutline MCP Server & x402 Social View Verifier
+
+Live remote Model Context Protocol (MCP) server and Base Mainnet x402 API for [Cutline](https://cutlinedrops.com).
+
+No local installation or API key is required for the hosted Streamable HTTP MCP endpoint.
+
+- **Hosted MCP Endpoint**: `https://cutlinedrops.com/api/mcp`
+- **Official MCP Registry**: `com.cutlinedrops/cutline` (v1.3.0)
+- **Server Card**: `https://cutlinedrops.com/.well-known/mcp/server-card.json`
+- **OpenAPI 3.1 Spec**: `https://cutlinedrops.com/openapi.json`
+- **Free Browser 1080p 9:16 Clip Remixer**: `https://cutlinedrops.com/remixer` (runs 100% locally in your browser, zero watermark, zero upload)
+- **Live Bulk View Verifier**: `https://cutlinedrops.com/verify`
+
+## Quick Connect (Streamable HTTP, Zero Auth)
+
+### Claude Desktop / Cursor / Windsurf / Cline
+
+```json
+{
+  "mcpServers": {
+    "cutline": {
+      "url": "https://cutlinedrops.com/api/mcp"
+    }
+  }
+}
+```
+
+### Test with curl
+
+```bash
+curl -sS -X POST https://cutlinedrops.com/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
+```
+
+## Tools
+
+| Tool | Purpose |
+| --- | --- |
+| `list_open_drops` | Browse live pay-per-view clipping drops with CPM, remaining pool, and zero-signup claim URLs |
+| `get_clipper_leaderboard` | Fetch aggregated verified views and earnings across ranked clippers (zero PII) |
+| `verify_clip_post` | Live-verify public TikTok, Instagram Reels, or YouTube Shorts views, likes, and handle ownership |
+| `verify_clip_batch` | Audit multiple public social clip URLs in parallel |
+| `calculate_clipping_roi` | Compare creator and brand economics across Cutline, Whop Content Rewards, Vyro, and OpusClip |
+
+## Autonomous x402 Endpoints (Base Mainnet USDC)
+
+AI agents can call metered social verification endpoints directly with zero signup via HTTP 402 (`eip155:8453`, Base USDC):
+
+- `POST https://cutlinedrops.com/api/x402/verify-post` ($0.01 USDC): single clip live view and handle audit
+- `POST https://cutlinedrops.com/api/x402/audit-creator` ($0.02 USDC): multi-post creator verification summary
+- `POST https://cutlinedrops.com/api/x402/verify-batch` ($0.05 USDC): up to 250 TikTok, Reels, and YouTube Shorts URLs in parallel with anomaly flags
+
+Discovery manifest: `https://cutlinedrops.com/.well-known/x402`
+
+## Open Aggregator Feeds
+
+- Live Board JSON: `https://cutlinedrops.com/api/board.json`
+- RSS Feed (supports `?ref=@partner` 5% referral tagging): `https://cutlinedrops.com/feed.xml`
+- Live SVG Pool Badge: `https://cutlinedrops.com/api/badge/board.svg`
+
+## License
+
+MIT
